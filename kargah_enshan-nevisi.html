@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارگاه انشانویسی | ادبیات دهم حسابداری</title>
+<style>
+:root{--ink:#17243a;--muted:#64748b;--paper:#f6f7fb;--card:#fff;--primary:#3157a4;--accent:#e7ad55;--line:#e6eaf1;--soft:#edf2ff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,"Vazirmatn",sans-serif;line-height:1.9}
+header{background:linear-gradient(125deg,#17243a,#29477e);color:white;padding:42px 7vw 54px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px;max-width:1100px;margin:auto}.brand{font-weight:bold;font-size:18px}.tag{border:1px solid #ffffff55;border-radius:30px;padding:4px 13px;font-size:12px}
+.hero{max-width:1100px;margin:42px auto 0}.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.5;margin:0 0 12px}.hero p{color:#d9e3f7;max-width:680px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{border:0;border-radius:12px;padding:11px 18px;font:inherit;cursor:pointer;background:var(--accent);color:#18243a;font-weight:bold}.btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff55}
+main{max-width:1100px;margin:-20px auto 60px;padding:0 20px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat,.panel,.lesson,.method,.sample,.quiz{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 24px #17243a08}.stat strong{display:block;font-size:22px;color:var(--primary)}.stat span{font-size:13px;color:var(--muted)}
+section{margin-top:42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:16px}.section-head h2{margin:0;font-size:24px}.section-head p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.method{transition:.2s}.method:hover{transform:translateY(-3px);border-color:#b9c9ee}.number{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--soft);color:var(--primary);font-weight:bold}.method h3{margin:10px 0 5px;font-size:17px}.method p{margin:0;color:var(--muted);font-size:13px}.method button{margin-top:13px;background:none;border:0;color:var(--primary);font:inherit;font-weight:bold;cursor:pointer;padding:0}
+.panel{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center}.panel h3{margin-top:0}.steps{padding:0 20px 0 0;margin:0}.steps li{margin:8px 0}.tip{background:#fff7e9;border-right:4px solid var(--accent);padding:12px 15px;border-radius:10px;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sample h3,.quiz h3{margin-top:0}.sample p{color:#475569}.mark{background:#fff0c8;padding:1px 5px;border-radius:4px}
+textarea,input{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;background:#fbfcff;color:var(--ink)}textarea{min-height:110px;resize:vertical}.field{margin:12px 0}.field label{display:block;font-size:13px;font-weight:bold;margin-bottom:5px}
+.feedback{margin-top:10px;font-size:13px;color:var(--primary);font-weight:bold;min-height:24px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:28px;border-top:1px solid var(--line)}
+.modal{display:none;position:fixed;inset:0;background:#101827aa;z-index:5;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{background:white;border-radius:18px;padding:24px;max-width:560px;width:100%;max-height:85vh;overflow:auto}.close{float:left;border:0;background:#eef2f8;border-radius:9px;padding:5px 10px;cursor:pointer;font-size:18px}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.panel,.two{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:18px}.hero{margin-top:30px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:5px}header{padding:25px 6vw 45px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">✍️ کارگاه انشانویسی</div><span class="tag">ادبیات فارسی | پایه دهم حسابداری</span></nav>
+<div class="hero">
+<h1>از یک فکر ساده،<br>یک انشای خواندنی بساز!</h1>
+<p>ایده پیدا کن، ذهنت را مرتب کن و قدم‌به‌قدم یاد بگیر چطور انشایی منسجم، خلاقانه و زیبا بنویسی.</p>
+<div class="hero-actions"><button class="btn" onclick="document.getElementById('methods').scrollIntoView({behavior:'smooth'})">شروع یادگیری</button><button class="btn secondary" onclick="document.getElementById('practice').scrollIntoView({behavior:'smooth'})">رفتن به تمرین‌ها</button></div>
+</div>
+</header>
+<main>
+<div class="stats">
+<div class="stat"><strong>۶+</strong><span>روش ایده‌پردازی و نگارش</span></div>
+<div class="stat"><strong>۴ مرحله</strong><span>از موضوع تا متن نهایی</span></div>
+<div class="stat"><strong>تمرین‌محور</strong><span>یادگیری همراه با مثال</span></div>
+</div>
+
+<section id="methods">
+<div class="section-head"><h2>روش‌های تولید فکر و نگارش</h2><p>برای دیدن توضیح هر روش، روی «بیشتر بدان» بزن.</p></div>
+<div class="grid">
+<article class="method"><span class="number">۱</span><h3>بارش فکری</h3><p>هر ایده‌ای که درباره موضوع به ذهنت می‌رسد، بدون قضاوت یادداشت کن.</p><button onclick="show('بارش فکری','موضوع را وسط صفحه بنویس. هر واژه، خاطره، پرسش یا تصویری را که به ذهنت می‌رسد ثبت کن. فعلاً ایده‌ها را نقد نکن؛ در پایان، بهترین‌ها را انتخاب و دسته‌بندی کن.','موضوع نمونه: پاییز | برگ، باران، مدرسه، بوی خاک، لباس گرم، شروع دوباره.')">بیشتر بدان ←</button></article>
+<article class="method"><span class="number">۲</span><h3>تداعی ذهنی</h3><p>از یک واژه شروع کن و ببین چه واژه‌ها و تصویرهایی به ذهنت می‌آیند.</p><button onclick="show('تداعی ذهنی','یک واژه انتخاب کن و هر چیزی را که با شنیدن آن به یادت می‌آید بنویس. سپس از میان ارتباط‌ها، یک مسیر مناسب برای انشا بساز.','نمونه: «دریا» ← موج ← سفر ← آزادی ← آرامش ← خاطره.')">بیشتر بدان ←</button></article>
+<article class="method"><span class="number">۳</span><h3>نقشه ذهنی</h3><p>موضوع اصلی را در مرکز قرار بده و شاخه‌های مرتبط را اطراف آن بنویس.</p><button onclick="show('نقشه ذهنی','عنوان را وسط کاغذ قرار بده. شاخه‌های اصلی مثل ظاهر، احساس، خاطره، علت و نتیجه را بکش و زیر هر شاخه جزئیات بنویس. این روش به مرتب‌کردن مطالب کمک می‌کند.','موضوع: کتاب | ظاهر کتاب، محتوای آن، حس خواندن، شخصیت‌ها، چیزی که یاد گرفتم.')">بیشتر بدان ←</button></article>
+<article class="method"><span class="number">۴</span><h3>پرسش‌سازی</h3><p>با پرسش‌هایی مثل چه کسی، کجا، چرا و چگونه موضوع را گسترش بده.</p><button onclick="show('پرسش‌سازی','درباره موضوع سؤال‌های متنوع طرح کن و برای هرکدام پاسخ کوتاه بنویس. پاسخ‌ها می‌توانند مواد اولیه بندهای انشا باشند.','موضوع: دوستی | دوست خوب چه ویژگی‌هایی دارد؟ چرا به دوست نیاز داریم؟ چگونه دوستی را حفظ کنیم؟')">بیشتر بدان ←</button></article>
+<article class="method"><span class="number">۵</span><h3>مشاهده و توصیف</h3><p>با دقت به جزئیات محیط نگاه کن و آنچه می‌بینی، می‌شنوی و حس می‌کنی بنویس.</p><button onclick="show('مشاهده و توصیف','موضوع را از نزدیک مشاهده کن. به رنگ، شکل، صدا، بو، حرکت و جزئیات توجه داشته باش. سپس آن‌ها را با واژه‌های دقیق و جمله‌های روشن توصیف کن.','نمونه: به‌جای «هوا خوب بود» بنویس «نسیم خنکی از میان شاخه‌ها می‌گذشت و صدای پرندگان در حیاط می‌پیچید».')">بیشتر بدان ←</button></article>
+<article class="method"><span class="number">۶</span><h3>مقایسه</h3><p>دو چیز یا دو موقعیت را از نظر شباهت‌ها و تفاوت‌ها بررسی کن.</p><button onclick="show('روش مقایسه','دو موضوع انتخاب کن. ابتدا شباهت‌ها و سپس تفاوت‌هایشان را بنویس. در پایان، نتیجه‌ای که از مقایسه می‌گیری بیان کن.','نمونه: زندگی در شهر و روستا؛ شلوغی و آرامش، امکانات، طبیعت و روابط اجتماعی.')">بیشتر بدان ←</button></article>
+</div>
+</section>
+
+<section>
+<div class="section-head"><h2>چطور یک انشای منظم بنویسیم؟</h2><p>چهار گام ساده برای ساختن متن</p></div>
+<div class="panel">
+<div><h3>نقشه راه انشانویسی</h3><ol class="steps"><li><b>انتخاب موضوع:</b> موضوعی روشن و قابل گسترش انتخاب کن.</li><li><b>ایده‌پردازی:</b> از بارش فکری یا نقشه ذهنی کمک بگیر.</li><li><b>نوشتن متن:</b> مقدمه، بدنه و نتیجه‌گیری را بنویس.</li><li><b>بازبینی:</b> غلط‌های املایی، تکرار واژه‌ها و ارتباط جمله‌ها را بررسی کن.</li></ol></div>
+<div class="tip"><b>نکته مهم:</b><br>مقدمه باید خواننده را با موضوع آشنا کند؛ بدنه، فکرها و جزئیات را گسترش می‌دهد؛ نتیجه‌گیری هم پیام یا جمع‌بندی انشا را بیان می‌کند.</div>
+</div>
+</section>
+
+<section>
+<div class="section-head"><h2>چند شیوه رایج برای نوشتن</h2><p>انتخاب شیوه به موضوع و هدف نویسنده بستگی دارد.</p></div>
+<div class="grid">
+<div class="method"><h3>انشای عینی</h3><p>بر پایه واقعیت‌ها و مشاهده مستقیم؛ مانند توصیف یک کلاس یا خیابان.</p></div>
+<div class="method"><h3>انشای ذهنی</h3><p>بر پایه خیال، احساس و برداشت شخصی؛ مانند «اگر پرنده بودم».</p></div>
+<div class="method"><h3>انشای توصیفی</h3><p>رسم‌کردن تصویری روشن با کلمات و توجه به جزئیات.</p></div>
+<div class="method"><h3>خاطره‌نویسی</h3><p>بازگویی یک اتفاق به ترتیب زمانی همراه با احساس و تجربه شخصی.</p></div>
+<div class="method"><h3>روایی</h3><p>تعریف یک ماجرا با شخصیت، زمان، مکان و روند اتفاق‌ها.</p></div>
+<div class="method"><h3>تأملی</h3><p>فکرکردن درباره یک موضوع و بیان دلیل‌ها و نتیجه‌گیری شخصی.</p></div>
+</div>
+</section>
+
+<section>
+<div class="section-head"><h2>نمونه کوتاه و تحلیل آن</h2><p>موضوع: یک روز بارانی</p></div>
+<div class="sample">
+<h3>صدای آرام باران</h3>
+<p><span class="mark">مقدمه:</span> باران که می‌بارد، انگار شهر برای لحظه‌ای آرام می‌گیرد و صدای قطره‌ها جای شلوغی روزمره را می‌گیرد.</p>
+<p><span class="mark">بدنه:</span> قطره‌ها روی شیشه می‌لغزند و کوچه زیر آسمان خاکستری برق می‌زند. بوی خاک نم‌خورده مرا به یاد روزهای کودکی می‌اندازد؛ روزهایی که تماشای باران از پشت پنجره، خودش یک سرگرمی شیرین بود.</p>
+<p><span class="mark">نتیجه‌گیری:</span> شاید باران فقط آب و ابر نباشد؛ گاهی فرصتی است برای مکث‌کردن و دیدن زیبایی‌های ساده زندگی.</p>
+<div class="tip">در این نمونه، توصیف حسی، خاطره و احساس شخصی در کنار ساختار سه‌بخشی انشا قرار گرفته‌اند.</div>
+</div>
+</section>
+
+<section id="practice">
+<div class="section-head"><h2>کارگاه تمرین</h2><p>خودت ایده بساز و یادگیری‌ات را امتحان کن.</p></div>
+<div class="two">
+<div class="quiz">
+<h3>تمرین ایده‌پردازی</h3>
+<p>موضوع «مدرسه» را انتخاب کن. سه ایده یا واژه مرتبط بنویس:</p>
+<div class="field"><label for="ideas">ایده‌های من</label><textarea id="ideas" placeholder="مثلاً: دوستی، زنگ تفریح، یادگیری..."></textarea></div>
+<button class="btn" onclick="document.getElementById('ideaFeedback').textContent=document.getElementById('ideas').value.trim().length>4?'آفرین! حالا ایده‌ها را دسته‌بندی کن و از یکی از آن‌ها یک بند بساز.':'چند ایده مرتبط با موضوع بنویس تا تمرین کامل شود.'">بررسی تمرین</button><div class="feedback" id="ideaFeedback"></div>
+</div>
+<div class="quiz">
+<h3>آزمون کوتاه</h3>
+<p><b>کدام روش برای تولید سریع تعداد زیادی ایده، بدون قضاوت اولیه مناسب‌تر است؟</b></p>
+<div class="field"><label><input type="radio" name="q" value="a" style="width:auto"> مقایسه</label><label><input type="radio" name="q" value="b" style="width:auto"> بارش فکری</label><label><input type="radio" name="q" value="c" style="width:auto"> خاطره‌نویسی</label></div>
+<button class="btn" onclick="checkQuiz()">ثبت پاسخ</button><div class="feedback" id="quizFeedback"></div>
+</div>
+</div>
+</section>
+</main>
+<footer>کارگاه آموزشی انشانویسی · ویژه ادبیات فارسی پایه دهم رشته حسابداری</footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle"></h2><p id="modalText"></p><div class="tip" id="modalExample"></div></div></div>
+<script>
+function show(title,body,example){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=body;document.getElementById('modalExample').textContent=example;document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function checkQuiz(){let v=document.querySelector('input[name="q"]:checked');let f=document.getElementById('quizFeedback');if(!v){f.textContent='اول یکی از گزینه‌ها را انتخاب کن.';return}f.textContent=v.value==='b'?'درست است! بارش فکری برای تولید آزادانه ایده‌ها به کار می‌رود.':'این گزینه درست نیست؛ دوباره به تعریف روش‌ها فکر کن.'}
+</script>
+</body>
+</html>
